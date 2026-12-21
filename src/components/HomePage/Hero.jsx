@@ -17,7 +17,7 @@ function Hero() {
                 View Projects
               </Link>
 
-              <a href="#contact-section" className="btn secondary">
+              <a href="#contact" className="btn secondary">
                 &nbsp;&nbsp;&nbsp;Contact&nbsp;&nbsp;&nbsp;
               </a>
             </div>
