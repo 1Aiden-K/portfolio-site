@@ -54,6 +54,10 @@
   color: var(--accent);
 }
 
+.hero p span {
+  color: var(--accent);
+}
+
 .hero-text {
   max-width: 650px;
   color: var(--text);

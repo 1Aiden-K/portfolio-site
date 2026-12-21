@@ -41,7 +41,6 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/experience" element={<ExperiencePage />} />
-          <Route path="/contact" element={<ContactPage />} />
           <Route path="/other-work" element={<OtherWorkPage />} />
         </Routes>
       </main>

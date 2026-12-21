@@ -18,7 +18,6 @@ function Navbar({ progress }) {
         <NavLink to="/">Home</NavLink>
         <NavLink to="/projects">Projects</NavLink>
         <NavLink to="/experience">Experience</NavLink>
-        <NavLink to="/contact">Contact</NavLink>
         <NavLink to="/other-work">Other Work</NavLink>
       </div>
     </nav>
