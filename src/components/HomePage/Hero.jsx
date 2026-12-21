@@ -7,19 +7,19 @@ function Hero() {
           <div>
             <p className="eyebrow">Classical and Quantum Computing</p>
             <h1>
-              aidens<span>Portfolio</span>Website
+              aidens-<span>portfolio</span>-website
             </h1>
             <p className="hero-text">
-              ECE + Phsyics @ Duke
+              ECE + Phsyics <span>@</span> Duke
             </p>
             <div className="hero-buttons">
               <Link to="/projects" className="btn primary">
                 View Projects
               </Link>
 
-              <Link to="/contact" className="btn secondary">
+              <a href="#contact-section" className="btn secondary">
                 &nbsp;&nbsp;&nbsp;Contact&nbsp;&nbsp;&nbsp;
-              </Link>
+              </a>
             </div>
           </div>
         </section>
