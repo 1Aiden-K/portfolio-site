@@ -10,7 +10,6 @@ import Footer from "./components/Footer";
 
 import HomePage from "./pages/HomePage";
 import ProjectsPage from "./pages/ProjectsPage";
-import ContactPage from "./pages/ContactPage";
 import ExperiencePage from "./pages/ExperiencePage";
 import OtherWorkPage from "./pages/OtherWorkPage";
 
